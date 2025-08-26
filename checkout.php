@@ -80,5 +80,6 @@ $stmt->execute();
 $stmt->close();
 
 // 8. Redirect
-header("Location: order.php?order_id=$order_id&invoice_id=$invoice_id");
+header("location: checkoutpage.php?order_id=$order_id");
+// header("Location: order.php?order_id=$order_id&invoice_id=$invoice_id");
 exit();

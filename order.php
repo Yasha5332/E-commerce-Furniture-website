@@ -1,5 +1,5 @@
 <?php
-
+ 
     if (isset($_GET['payment_method']) && isset($_GET['order_id'])) {
         $payment_method = $_GET['payment_method'];
         $order_id       = $_GET['order_id'];
@@ -80,7 +80,7 @@
         overflow: visible;
        }
   h1 { background: #0c8f93ff; color: #fff; padding: 20px 20px; border-radius: 6px; text-align: center; }
-  .section { display: flex; justify-content: space-between; margin-top: 20px; }
+  .section { display: flex; justify-content: space-between; margin-top: 20px;align-items: center; }
   .section div { width: 45%; }
   table { width: 100%; border-collapse: collapse; margin-top: 20px; }
   th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
@@ -161,20 +161,10 @@
   </table>
 
   <div class="section" style="margin-top: 20px;">
-    <div style="width:100%;display:flex; gap: 20px;justify-content:flex-end;">
-      <p>Payment Method</p>
-      <select id="paymentSelect">
-        <option value="Cash On Delivery">Cash On Delivery</option>
-        <option value="Bank Transfer">Bank Transfer</option>
-        <option value="KBZPay">KBZPay</option>
-        <option value="WavePay">WavePay</option>
-        <option value="AYA Pay">AYA Pay</option>
-        <option value="OK Dollar">OK Dollar</option>
-      </select>
-      <button class="savebtn" onclick="savePayment()">Save</button>
-
+    <div style="width:100%;height:fit-content;display:flex; gap: 20px;justify-content:flex-end;align-items:center;">
+      <p>Payment Method :</p>
+      <p style="background:#eee;padding:15px;border-radius:5px;"><?php echo $payment_method; ?></p>
     </div>
-
   </div>
 
   <div class="actions">
